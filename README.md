@@ -172,4 +172,4 @@ The optimized static bundle will be generated inside the `dist/` folder.
 
 - **License:** Released under the [MIT License](LICENSE). Copyright © 2026 **Maseer Ahamed ([AHD-Dev](https://github.com/AHD-Dev))**.
 - **Third-Party Attributions:** See [THIRDPARTY.md](THIRDPARTY.md) for open-source libraries, fonts, icons, and bundled AI-generated imagery details.
-"# studio-aurelia" 
+
