@@ -4,7 +4,7 @@
 [![React](https://img.shields.io/badge/React-18+-1A1C1B.svg?logo=react)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5+-1A1C1B.svg?logo=vite)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4+-1A1C1B.svg?logo=tailwindcss)](https://tailwindcss.com/)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Online-79542E.svg)](https://fanciful-cendol-321ca5.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Online-79542E.svg)](https://studio-aurelia-demo.netlify.app)
 
 **STUDIO AURELIA** is an ultra-premium, editorial-grade **React + Vite + Tailwind CSS** template crafted specifically for architectural studios, interior designers, urban planners, and luxury real estate monographs.
 
@@ -14,7 +14,7 @@ Built with **Motion v12**, it delivers 60fps buttery-smooth scroll reveals, shar
 
 ## 🌐 Live Demo
 
-👉 **[View Live Preview](https://studio-aurelia-demo.netlify.app/)**
+👉 **[View Live Preview](https://studio-aurelia-demo.netlify.app)**
 
 ---
 
@@ -115,6 +115,7 @@ studio-aurelia/
 │   ├── App.jsx                    # Route mapping
 │   ├── index.css                  # Tailwind directives & base resets
 │   └── main.jsx                   # React root entry
+├── .gitignore
 ├── index.html
 ├── LICENSE
 ├── package.json
@@ -168,8 +169,13 @@ The optimized static bundle will be generated inside the `dist/` folder.
 
 ---
 
+## 📌 Project Status
+
+This template is released as a complete, feature-stable open-source foundation (`v1.0.0`). It is provided "as-is" under the MIT License for personal and commercial projects, with no ongoing maintenance or feature updates planned.
+
+---
+
 ## 📄 License & Credits
 
 - **License:** Released under the [MIT License](LICENSE). Copyright © 2026 **Maseer Ahamed ([AHD-Dev](https://github.com/AHD-Dev))**.
 - **Third-Party Attributions:** See [THIRDPARTY.md](THIRDPARTY.md) for open-source libraries, fonts, icons, and bundled AI-generated imagery details.
-
