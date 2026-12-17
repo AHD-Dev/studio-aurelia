@@ -1,0 +1,59 @@
+/* Smooth Scroll & Clean Hairlines */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Accordion Smooth Height Grid Animation */
+.accordion-content-grid {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.38s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.accordion-content-grid.is-open {
+  grid-template-rows: 1fr;
+}
+
+.accordion-content-inner {
+  overflow: hidden;
+}
+
+/* Slow Editorial Image Hover Zoom */
+.image-scale-slow {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.group:hover .image-scale-slow {
+  transform: scale(1.03);
+}
+
+/* Hide default cursor on desktop when custom cursor is active */
+@media (pointer: fine) {
+  body {
+    cursor: default;
+  }
+}
+
+/* ============================================================
+   Scroll Reveal Classes (used by useScrollReveal hook)
+   ============================================================ */
+.reveal-init {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-init {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

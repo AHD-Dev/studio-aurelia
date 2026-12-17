@@ -1,0 +1,81 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "surface": "#faf9f7",
+        "surface-dim": "#dadad8",
+        "surface-bright": "#faf9f7",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f4f3f1",
+        "surface-container": "#efeeec",
+        "surface-container-high": "#e9e8e6",
+        "surface-container-highest": "#e3e2e0",
+        "surface-variant": "#e3e2e0",
+        "on-surface": "#1a1c1b",
+        "on-surface-variant": "#50453b",
+        "inverse-surface": "#2f3130",
+        "inverse-on-surface": "#f1f1ef",
+        "outline": "#82756a",
+        "outline-variant": "#d4c4b7",
+        "surface-tint": "#7c5730",
+        "primary": "#79542e",
+        "primary-container": "#956c44",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#fffbff",
+        "primary-fixed": "#ffdcbd",
+        "primary-fixed-dim": "#eebd8e",
+        "on-primary-fixed": "#2c1600",
+        "on-primary-fixed-variant": "#61401b",
+        "inverse-primary": "#eebd8e",
+        "secondary": "#605e5b",
+        "secondary-container": "#e6e2de",
+        "on-secondary": "#ffffff",
+        "on-secondary-container": "#666461",
+        "secondary-fixed": "#e6e2de",
+        "secondary-fixed-dim": "#cac6c2",
+        "on-secondary-fixed": "#1c1b19",
+        "on-secondary-fixed-variant": "#484644",
+        "tertiary": "#5d5c57",
+        "tertiary-container": "#767470",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-container": "#fdffde",
+        "tertiary-fixed": "#e5e2dc",
+        "tertiary-fixed-dim": "#c9c6c1",
+        "on-tertiary-fixed": "#1c1c18",
+        "on-tertiary-fixed-variant": "#474743",
+        "error": "#ba1a1a",
+        "error-container": "#ffdad6",
+        "on-error": "#ffffff",
+        "on-error-container": "#93000a",
+        "background": "#faf9f7",
+        "on-background": "#1a1c1b"
+      },
+      borderRadius: {
+        DEFAULT: "0px",
+        none: "0px",
+        sm: "0px",
+        md: "0px",
+        lg: "0px",
+        xl: "0px",
+        full: "0px"
+      },
+      fontFamily: {
+        headline: ["'Playfair Display'", "Georgia", "serif"],
+        body: ["'Plus Jakarta Sans'", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+      },
+      letterSpacing: {
+        'tight-editorial': '-0.025em',
+        'heading': '-0.015em',
+        'tracked': '0.14em',
+        'tracked-wide': '0.16em'
+      }
+    },
+  },
+  plugins: [],
+};
