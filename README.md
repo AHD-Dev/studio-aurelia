@@ -14,7 +14,7 @@ Built with **Motion v12**, it delivers 60fps buttery-smooth scroll reveals, shar
 
 ## 🌐 Live Demo
 
-👉 **[View Live Preview]([https://studio-aurelia-demo.netlify.app](https://demo-studio-aurelia.vercel.app/))**
+👉 **[View Live Preview](https://demo-studio-aurelia.vercel.app)**
 
 ---
 
